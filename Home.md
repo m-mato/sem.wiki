@@ -7,4 +7,7 @@ Our system is based on Java platform and has 4 basic classes: Sportsman, Event, 
 Sportsman can have 2 roles: administrator or player.
 Structure of SEM can be better seen on our use case and class diagram :).
 
+![no USE CASE was found](https://raw.githubusercontent.com/m-mato/sem/dev/doc/use_case.png)
+![no class diagram was found](https://raw.githubusercontent.com/m-mato/sem/dev/doc/class_diagram.png)
+
 
