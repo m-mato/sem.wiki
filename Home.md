@@ -1,4 +1,4 @@
-# Welcome to our page about SEM!
+Welcome to our page about SEM!
 
 SEM is system for management of sporting events. It can be helpful if you need
 to organize events, specify which sportsmans will be there or to add results or notes about
